@@ -1,4 +1,4 @@
-### Workflow for deriving indicators to assess the impacts of alien invasive species (AIS) 
+### Workflow for deriving indicators to assess the impacts of alien invasive species (AIS), using open data to make the process more transparent, accessible, and cost-effective
 
 #### Phase 1: Identification of Data Sources and Preliminary Research
 
