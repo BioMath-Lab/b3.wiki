@@ -1,6 +1,4 @@
-Certainly! Deriving indicators to assess the impacts of alien invasive species (AIS) is an important aspect of environmental management and conservation planning. Utilizing open data can make the process more transparent, accessible, and cost-effective. Below is a workflow for deriving these indicators.
-
-### Workflow
+### Workflow for deriving indicators to assess the impacts of alien invasive species (AIS) 
 
 #### Phase 1: Identification of Data Sources and Preliminary Research
 
